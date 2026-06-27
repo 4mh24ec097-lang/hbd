@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Beautiful ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="music/birthday.mp3" type="audio/mp3">
+</audio>
+
+<div class="hero">
+
+<h3>For Someone Very Special ❤️</h3>
+
+<h1>HEY BEAUTIFUL</h1>
+
+<h2>HAPPY BIRTHDAY 🎂</h2>
+
+<img src="images/her.jpg" class="mainPhoto">
+
+<p>
+
+May your birthday be as beautiful as your smile,
+
+as wonderful as your heart,
+
+and as unforgettable as the happiness you bring into everyone's life.
+
+</p>
+
+<button onclick="next()">Continue ❤️</button>
+
+</div>
+
+
+<section id="gallery">
+
+<h1>Some Beautiful Memories 📸</h1>
+
+<div class="photos">
+
+<img src="images/photo1.jpg">
+
+<img src="images/photo2.jpg">
+
+<img src="images/photo3.jpg">
+
+<img src="images/photo4.jpg">
+
+<img src="images/photo5.jpg">
+
+</div>
+
+<div class="wish">
+
+<h2>
+
+"Life becomes more beautiful when wonderful people like you exist."
+
+</h2>
+
+<p>
+
+Every smile of yours deserves a thousand reasons to celebrate.
+
+Today is not just your birthday...
+
+It is the day the world received one of its most beautiful souls.
+
+May all your dreams come true.
+
+May your heart always stay happy.
+
+May every year bring you even more success,
+
+love,
+
+peace,
+
+and endless laughter.
+
+Happy Birthday once again Beautiful ❤️
+
+</p>
+
+</div>
+
+<div class="giftBox" onclick="giftOpen()">
+
+🎁
+
+</div>
+
+<p class="giftText">
+
+Click the Gift
+
+</p>
+
+</section>
+
+
+<div id="surprise">
+
+<h1>✨ Surprise ✨</h1>
+
+<h2>
+
+You are one of the most precious people in my life ❤️
+
+</h2>
+
+<p>
+
+No matter how busy life becomes,
+
+I'll always be thankful that it gave me a best friend like you.
+
+Keep smiling.
+
+Keep shining.
+
+Never stop believing in yourself.
+
+You deserve every happiness in this universe.
+
+Happy Birthday Beautiful ❤️
+
+</p>
+
+<h1>🎈🎉🎂❤️</h1>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+function next(){
+
+document.querySelector(".hero").style.display="none";
+
+document.getElementById("gallery").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+function giftOpen(){
+
+document.getElementById("gallery").style.display="none";
+
+document.getElementById("surprise").style.display="block";
+
+confetti();
+
+}
+
+function confetti(){
+
+for(let i=0;i<300;i++){
+
+let div=document.createElement("div");
+
+div.innerHTML="❤️";
+
+div.style.position="fixed";
+
+div.style.left=Math.random()*100+"vw";
+
+div.style.top="-50px";
+
+div.style.fontSize=(Math.random()*30+20)+"px";
+
+div.style.animation="fall "+(Math.random()*4+3)+"s linear forwards";
+
+document.body.appendChild(div);
+
+}
+
+}
+
+const style=document.createElement("style");
+
+style.innerHTML=`
+
+@keyframes fall{
+
+to{
+
+transform:translateY(110vh) rotate(720deg);
+
+opacity:0;
+
+}
+
+}
+
+`;
+
+document.head.appendChild(style);
